@@ -31,7 +31,6 @@ Built with vanilla **HTML, CSS, and JavaScript** — no frameworks, no build ste
 
 ## Project Structure
 
-```
 pixelartproj/
 ├── index.html   # App layout and UI structure
 ├── style.css    # Dark-themed, responsive styling
