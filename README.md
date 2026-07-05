@@ -27,13 +27,14 @@ Built with vanilla **HTML, CSS, and JavaScript** — no frameworks, no build ste
 | `Ctrl + Z` | Undo |
 | `Ctrl + Y` | Redo |
 
-## Project Structure
+## 📂 Project Structure
 
+```text
 pixelartproj/
-├── index.html   # App layout and UI structure
-├── style.css    # Dark-themed, responsive styling
-└── script.js    # Drawing logic, state management, and interactions
-
+├── index.html      # App layout and UI structure
+├── style.css       # Dark-themed, responsive styling
+└── script.js       # Drawing logic, state management, and interactions
+```
 
 ## How It Works
 
