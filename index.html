@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pixel Studio | Pixel Drawing App</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header class="app-header">
+
+        <div class="logo-section">
+
+            <h1>🎨 Pixel Studio</h1>
+
+            <p>Draw • Create • Export</p>
+
+        </div>
+
+        <div class="header-actions">
+
+            <button id="clearCanvasBtn">
+                Clear Canvas
+            </button>
+
+            <button id="downloadBtn">
+                Export PNG
+            </button>
+
+        </div>
+
+    </header>
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="workspace">
+
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+
+            <!-- Drawing Tools -->
+
+            <section class="panel">
+
+                <h2>Drawing Tools</h2>
+
+                <div class="tool-buttons">
+
+                    <button
+                        class="tool-btn active"
+                        data-tool="pen"
+                        aria-label="Pen Tool">
+                        ✏️
+                    </button>
+
+                    <button
+                        class="tool-btn"
+                        data-tool="eraser"
+                        aria-label="Eraser Tool">
+                        🧹
+                    </button>
+
+                    <button
+                        class="tool-btn"
+                        data-tool="fill"
+                        aria-label="Fill Tool">
+                        🪣
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!-- Colors -->
+
+            <section class="panel">
+
+                <h2>Colors</h2>
+
+                <div id="colorPalette"
+                    class="color-palette">
+
+                </div>
+
+                <label class="color-picker">
+
+                    Pick Custom Color
+
+                    <input
+                        type="color"
+                        id="customColor"
+                        value="#000000">
+
+                </label>
+
+            </section>
+
+            <!-- Canvas Settings -->
+
+            <section class="panel">
+
+                <h2>Canvas</h2>
+
+                <label>
+
+                    Grid Size
+
+                    <select id="gridSize">
+
+                        <option value="16">16 × 16</option>
+
+                        <option value="32" selected>32 × 32</option>
+
+                        <option value="64">64 × 64</option>
+
+                    </select>
+
+                </label>
+
+            </section>
+
+            <!-- Future Features -->
+
+            <section class="panel">
+
+    <h2>History</h2>
+
+    <div class="history-buttons">
+
+        <button id="undoBtn">
+            ↩ Undo
+        </button>
+
+        <button id="redoBtn">
+            ↪ Redo
+        </button>
+
+    </div>
+
+</section>
+
+        </aside>
+
+        <!-- Canvas Area -->
+
+        <section class="canvas-section">
+
+            <div class="canvas-wrapper">
+
+                <canvas id="pixelCanvas"></canvas>
+
+            </div>
+
+            <div class="status-bar">
+
+                <span>
+                    Tool :
+                    <strong id="currentTool">
+                        Pen
+                    </strong>
+                </span>
+
+                <span>
+                    Color :
+                    <strong id="currentColor">
+                        #000000
+                    </strong>
+                </span>
+
+                <span>
+                    Grid :
+                    <strong id="currentGrid">
+                        32 × 32
+                    </strong>
+                </span>
+
+            </div>
+
+        </section>
+
+    </main>
+
+<script src="script.js"></script>
+
+
+</body>
+
+
+</html>
+
