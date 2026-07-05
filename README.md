@@ -34,7 +34,6 @@ pixelartproj/
 ├── style.css    # Dark-themed, responsive styling
 └── script.js    # Drawing logic, state management, and interactions
 
----
 
 ## How It Works
 
